@@ -1,0 +1,37 @@
+{
+  "ollama": "0.40.22",
+  "model": "qwen3:4b-instruct",
+  "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "quantization": "Q4_K_M",
+  "model_context": 262144,
+  "options": {
+    "num_ctx": 2048,
+    "seed": 42,
+    "temperature": 0.0,
+    "top_k": 20,
+    "top_p": 0.95,
+    "repeat_penalty": 1.05,
+    "repeat_last_n": 64,
+    "stop": [
+      "<|im_start|>",
+      "<|im_end|>"
+    ]
+  },
+  "map_limit": 144,
+  "final_limit": 288,
+  "map_prompt": "Summarize this research passage in 45-60 English words. Preserve the task, key findings, conditions and important numbers where present. Use only the passage. Return only a concise paragraph.",
+  "final_prompt": "Write a standalone scientific abstract of about 130 English words from the material below. Explain the problem, tasks, main results and implications. Use only supported claims. Avoid repetition. Return only the abstract.",
+  "document_tokens": 6645,
+  "source_sha256": "2f3b5b6d52e9350b89b9b384be883f9a42b558f015f98bd36936ccdb11d0471c",
+  "reference_sha256": "9597f645fa2ed241ae31cd867771e71ea15ede9d498117e1d1b409403c10aa88",
+  "packages": {
+    "httpx": "0.28.1",
+    "pandas": "2.2.3",
+    "rouge-score": "0.1.2",
+    "tokenizers": "0.21.4"
+  },
+  "chunk_sizes": [
+    1400,
+    960
+  ]
+}

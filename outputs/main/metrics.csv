@@ -1,0 +1,4 @@
+method,chunk_size,chunks,rouge1,rouge2,rougeL,seconds
+reduce,1400,6,39.711,13.091,21.661,144.18
+reduce,960,8,27.559,6.349,14.173,144.855
+baseline,1664,0,51.852,17.627,29.63,41.724
